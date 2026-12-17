@@ -13,7 +13,7 @@ for (const id of [
 ]) {
   const file = id + ".flac";
   await copyFile(
-    new URL("../../docs/reports/live/" + file, import.meta.url),
+    new URL("../reports/live/" + file, import.meta.url),
     new URL(file, output),
   );
 }

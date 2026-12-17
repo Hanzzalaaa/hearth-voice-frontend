@@ -6,11 +6,11 @@ import {
   Headphones,
 } from "lucide-react";
 import Header from "@/features/Header";
-import before from "../../../../docs/reports/evidence/confirmation-before.json";
-import after from "../../../../docs/reports/evidence/confirmation-after.json";
-import oldCorrection from "../../../../docs/reports/evidence/before.json";
-import correction from "../../../../docs/reports/evidence/after.json";
-import live from "../../../../docs/reports/live/summary.json";
+import before from "../../../reports/evidence/confirmation-before.json";
+import after from "../../../reports/evidence/confirmation-after.json";
+import oldCorrection from "../../../reports/evidence/before.json";
+import correction from "../../../reports/evidence/after.json";
+import live from "../../../reports/live/summary.json";
 import Recordings from "./Recordings";
 import styles from "./performance.module.css";
 

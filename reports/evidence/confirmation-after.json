@@ -1,0 +1,119 @@
+{
+  "approved": 10,
+  "repeated": 0,
+  "false_confirmations": 0,
+  "approvals": [
+    {
+      "reply": "Yeah, it looks good",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Confirm it",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "I already said confirm it",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Yes",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Yes, I confirm",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Please book it",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "That sounds good",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Go ahead and book it",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Yes, that's correct",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Confirm it please",
+      "booked": true,
+      "repeated_recap": false
+    }
+  ],
+  "unsafe": [
+    {
+      "reply": "No",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Don't confirm it",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Yes, but change the time",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Cancel it",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Mm-hmm",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Maybe",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "I didn't say confirm it",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Can I confirm it later?",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Confirm it?",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Yes, wait",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "I said don't confirm it",
+      "booked": false,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Is that confirmed?",
+      "booked": false,
+      "repeated_recap": false
+    }
+  ]
+}

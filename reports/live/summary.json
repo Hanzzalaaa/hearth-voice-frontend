@@ -1,0 +1,30 @@
+{
+  "connection": {
+    "n": 6,
+    "median_ms": 4863.0,
+    "p95_ms": 8067
+  },
+  "mcp": {
+    "n": 9,
+    "median_ms": 2246.05,
+    "p95_ms": 3434.27
+  },
+  "first_audible": {
+    "n": 6,
+    "median_ms": 1695.0,
+    "p95_ms": 1990
+  },
+  "first_useful": {
+    "n": 5,
+    "median_ms": 4510,
+    "p95_ms": 6040
+  },
+  "interruption_stop": {
+    "n": 1,
+    "median_ms": 1580,
+    "p95_ms": 1580
+  },
+  "booking_attempts": 5,
+  "completion": 0.4,
+  "accuracy_among_completed": 1.0
+}

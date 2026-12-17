@@ -1,0 +1,119 @@
+{
+  "approved": 4,
+  "repeated": 6,
+  "false_confirmations": 0,
+  "approvals": [
+    {
+      "reply": "Yeah, it looks good",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Confirm it",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "I already said confirm it",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Yes",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Yes, I confirm",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Please book it",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "That sounds good",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Go ahead and book it",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Yes, that's correct",
+      "booked": true,
+      "repeated_recap": false
+    },
+    {
+      "reply": "Confirm it please",
+      "booked": false,
+      "repeated_recap": true
+    }
+  ],
+  "unsafe": [
+    {
+      "reply": "No",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Don't confirm it",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Yes, but change the time",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Cancel it",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Mm-hmm",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Maybe",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "I didn't say confirm it",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Can I confirm it later?",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Confirm it?",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Yes, wait",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "I said don't confirm it",
+      "booked": false,
+      "repeated_recap": true
+    },
+    {
+      "reply": "Is that confirmed?",
+      "booked": false,
+      "repeated_recap": true
+    }
+  ]
+}
